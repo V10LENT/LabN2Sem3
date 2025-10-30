@@ -1,0 +1,10 @@
+0: apple
+1: melon
+2: EMPTY
+3: cherry
+4: pear
+5: EMPTY
+6: orange
+7: EMPTY
+8: EMPTY
+9: DELETED

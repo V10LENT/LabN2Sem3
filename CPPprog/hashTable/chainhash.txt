@@ -1,0 +1,10 @@
+0: apple -> NULL
+1: NULL
+2: NULL
+3: cherry -> NULL
+4: pear -> NULL
+5: NULL
+6: orange -> NULL
+7: NULL
+8: NULL
+9: melon -> NULL

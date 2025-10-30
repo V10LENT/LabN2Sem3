@@ -1,0 +1,12 @@
+Tree name: myTree
+--------------------------------------------
+
+FULL BINARY TREE (top-down view)
+
+          15                     
+    10          20         
+ 5     12    17    21   
+
+
+#STRUCT
+myTree 15 10 20 5 12 17 21 #END
